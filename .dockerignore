@@ -1,0 +1,52 @@
+# Python virtual environment
+.venv
+
+# Git related
+.git
+.gitignore
+
+# IDE related
+.vscode
+.idea
+
+# AWS SAM build directory
+.aws-sam
+
+# Python cache files
+**/__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# macOS system files
+.DS_Store
+
+# Local environment files
+.env
+env.json
+
+# Test files (if not needed in the container)
+tests/
+
+# Azure Pipelines
+azure-pipelines.yml
+
+# SAM config (not needed in the container)
+#samconfig.toml
+
+# Backup or temporary files
+*.bak
+*.tmp
+*.swp
+
+# Log files
+*.log
+
+# If you have large data files that are not needed in the container
+# *.csv
+# *.json
+# *.xml
+
+# Specific to your project (adjust as needed)
+run_commands.sh
+run_commands_docker.sh
